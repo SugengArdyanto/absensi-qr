@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Absensi QR Siswa</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/html5-qrcode" defer></script>
+    <script src="scanner.js" defer></script>
+    <script src="api.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>ABSENSI QR SISWA</h1>
+
+        <h2>UPT SDN 015 SUMBER MAKMUR</h2>
+
+    </header>
+
+    <main>
+
+        <div class="scanner-card">
+
+            <div id="reader"></div>
+
+            <button id="btnScan">
+
+                📷 Mulai Kamera
+
+            </button>
+
+        </div>
+
+        <div class="info-card">
+
+            <table>
+
+                <tr>
+
+                    <td>QR</td>
+
+                    <td id="qrValue">-</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Nama</td>
+
+                    <td id="nama">-</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Kelas</td>
+
+                    <td id="kelas">-</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Status</td>
+
+                    <td id="statusData">
+
+                        Menunggu Scan
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="status-card">
+
+            <div id="status">
+
+                Sistem Siap
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>
